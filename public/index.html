@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexMail - Your Personal Inbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#">NEXMAIL</a>
+    <span>YOUR PERSONAL INBOX</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A NEW WAY TO EMAIL</p>
+      <h1>Your inbox.<br><span>Your space.</span></h1>
+      <p>A simple place to manage your messages. Create your NexMail account and get started.</p>
+    </section>
+    <section id="auth" class="panel">
+      <h2 id="authTitle">Welcome back</h2>
+      <p id="authSubtitle">Sign in to your NexMail account.</p>
+      <div class="tabs">
+        <button id="loginTab" type="button">Sign in</button>
+        <button id="registerTab" type="button">Create account</button>
+      </div>
+      <form id="authForm">
+        <label for="username">Username</label>
+        <input id="username" name="username" placeholder="Your username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Your password" required>
+        <button id="authSubmit" type="submit">Sign in →</button>
+        <p id="authMessage"></p>
+      </form>
+    </section>
+    <section id="mail" class="panel" hidden>
+      <div class="account">
+        <div id="avatar">N</div>
+        <div><strong id="accountName"></strong><p id="accountEmail"></p></div>
+        <button id="logoutButton" type="button">Sign out</button>
+      </div>
+      <nav>
+        <button id="composeButton" type="button">＋ Compose</button>
+        <button id="inboxButton" type="button">▣ Inbox</button>
+        <button id="sentButton" type="button">↗ Sent</button>
+      </nav>
+      <h2 id="mailTitle">Inbox</h2>
+      <button id="refreshButton" type="button">↻ Refresh</button>
+      <section id="composePanel" hidden>
+        <h3>New message</h3>
+        <form id="composeForm">
+          <label for="recipient">To (username)</label>
+          <input id="recipient" required>
+          <label for="subject">Subject</label>
+          <input id="subject" required>
+          <label for="body">Message</label>
+          <textarea id="body" required></textarea>
+          <button type="submit">Send message</button>
+          <button id="cancelCompose" type="button">Cancel</button>
+          <p id="composeMessage"></p>
+        </form>
+      </section>
+      <div id="messageList">Your messages will appear here.</div>
+    </section>
+  </main>
+  <footer>© 2026 NexMail</footer>
+  <script src="app.js"></script>
+</body>
+  </html>
