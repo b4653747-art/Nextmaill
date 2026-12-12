@@ -1,0 +1,322 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #090b14;
+  color: #f5f5fa;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0 30px;
+  border-bottom: 1px solid #242638;
+  color: #999caf;
+  font-size: 12px;
+}
+
+.brand {
+  color: white;
+  font-size: 27px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.brand span,
+.intro h1 span {
+  color: #a78bfa;
+}
+
+main {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+}
+
+.auth-layout {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 70px;
+  align-items: center;
+  width: 100%;
+  padding: 65px 0;
+}
+
+.eyebrow {
+  color: #a78bfa;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.intro h1 {
+  font-size: clamp(42px, 6vw, 70px);
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.intro p {
+  color: #a4a7ba;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 460px;
+}
+
+.auth-card {
+  background: #121522;
+  border: 1px solid #292d42;
+  border-radius: 18px;
+  padding: 32px;
+  width: 100%;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px;
+  background: transparent;
+  color: #a4a7ba;
+  border: 1px solid #303449;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #27213f;
+  color: #c4b5fd;
+  border-color: #8b5cf6;
+}
+
+h2 {
+  margin-bottom: 12px;
+}
+
+.auth-card p {
+  color: #a4a7ba;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #c8cad8;
+  font-size: 13px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  background: #0b0e19;
+  color: white;
+  border: 1px solid #303449;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #8b5cf6;
+}
+
+.primary-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 24px;
+  background: #8055e8;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  background: #946cf5;
+}
+
+.message {
+  margin-top: 15px;
+  color: #fca5a5;
+  font-size: 13px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.mail-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  width: 100%;
+  min-height: 600px;
+  border: 1px solid #292d42;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.sidebar {
+  background: #121522;
+  padding: 22px;
+  border-right: 1px solid #292d42;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 12px;
+  background: transparent;
+  color: #c4c7d8;
+  border: 1px solid #303449;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.sidebar .selected,
+.sidebar #composeButton {
+  background: #8055e8;
+  color: white;
+}
+
+.account-box {
+  margin-top: 50px;
+  overflow-wrap: anywhere;
+}
+
+.account-details {
+  margin: 12px 0;
+}
+
+.account-details small {
+  display: block;
+  color: #a4a7ba;
+  margin-top: 5px;
+}
+
+.avatar {
+  background: #8055e8;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.mail-content {
+  padding: 30px;
+  min-width: 0;
+}
+
+.mail-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.refresh-button,
+.secondary-button {
+  padding: 11px 16px;
+  background: #22263a;
+  color: white;
+  border: 1px solid #393e55;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.compose-panel {
+  background: #121522;
+  border: 1px solid #303449;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.compose-panel textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.compose-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.compose-actions button {
+  flex: 1;
+}
+
+.message-list {
+  color: #c4c7d8;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80px 15px;
+  color: #a4a7ba;
+}
+
+.empty-icon {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.empty-state h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  color: #777b90;
+  font-size: 12px;
+  padding: 25px 0;
+}
+
+@media (max-width: 750px) {
+  .auth-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .auth-card {
+    padding: 23px;
+  }
+
+  .mail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid #292d42;
+  }
+
+  .account-box {
+    margin-top: 20px;
+  }
+
+  .mail-content {
+    padding: 20px;
+  }
+  }
